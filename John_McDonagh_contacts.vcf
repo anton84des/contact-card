@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:John McDonagh
+N:McDonagh;John;;;
+item1.EMAIL;TYPE=INTERNET:jmd@cpgspace.com
+item1.X-ABLabel:
+TEL;TYPE=WORK:+353 86040619
+ORG:CPGspace
+TITLE:CEO
+item2.URL:www.linkedin.com/in/john-j-mcdonagh
+item2.X-ABLabel:PROFILE
+PHOTO:https://lh3.googleusercontent.com/contacts/AG6tpzEdPnjLlvtg8yzFdWPD-J
+ 0lUKHLvAhdtQubN1aaaaJTCRpXGUQ
+CATEGORIES:myContacts
+END:VCARD
